@@ -14,7 +14,7 @@ I build storefronts, booking systems and dashboards for the web, from the interf
       <p><a href="https://my-react-app-beryl-kappa.vercel.app"><b>Open site</b></a> &nbsp; <a href="https://github.com/huyhao2509/my-react-app">Source</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://persol-web.vercel.app"><img src="assets/your-eyes.jpg" width="100%" alt="Your Eyes eyewear store home page"></a>
+      <a href="https://persol-web.vercel.app"><img src="assets/your-eyes-v2.jpg" width="100%" alt="Your Eyes eyewear store home page"></a>
       <h3>Your Eyes</h3>
       <p>Eyewear store with search, filters, quick view, wishlist and cart, written without a framework.</p>
       <p><sub>HTML, CSS, JavaScript</sub></p>
